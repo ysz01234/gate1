@@ -460,8 +460,8 @@ EDGE_HOSTS = [
     h.strip()
     for h in os.environ.get(
         "EDGE_HOSTS",
-        "m.iyf.tv:443,allot.com:443,ct.877774.xyz:443,www.affirm.com:443,"
-        "staticdelivery.nexusmods.com:443,saas.sin.fan:443,www.sage.com:443",
+        "cf.vvhan.com:443,www.sloomb.com:443,ct.877774.xyz:443,cf2.996616.xyz:443,"
+        "www.gov.il:443,saas.sin.fan:443,openai.com:443,cf.vvhan.com:443",
     ).split(",")
     if h.strip()
 ]
